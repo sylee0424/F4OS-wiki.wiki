@@ -1,0 +1,41 @@
+
+## Before anything
+You must install [MCM](https://www.nexusmods.com/fallout4/mods/21497).
+
+## MCM is Necessary?
+It's not necessary if you can complie papyrus or type console command each time. If not, MCM is necessary.  
+
+## Where is option?
+Press [Esc] will display pause menu, there are "Mod Config" button, click it. Now you are in MCM menu, press "Fallout 4 Outfit System" at left list will display option.
+
+## Interface option
+
+### Hotkey for Interface Start
+It is as you read. Press [Hotkey] will display interface as target faced npc or player self.
+
+### Big button text size, Small button text size, List text size, Label text size
+It is as you read too. Change text size in Interface. default value is 48, 36, 30, 20.
+
+### Anchor position
+If you want move interface, this option will provide fixed point for [X Posistion] and [Y Posistion]. those two options are work move away from fixed point. default value is Top-Left.
+
+### X Posistion, Y Posistion
+Setting for how long away from [Anchor position]. default value is 0, 0.
+
+### Interface scale
+Stretch interface to scale. 1 is full screen (in 16:9 ratio screen). default value is 1.
+
+### Background opacity
+Set opacity of left and right list. Not affect in other component. default value is 1 (opaque).
+
+## Debug
+
+### Hotkey for Debug
+Same to Hotkey for Interface Start, but this target only picked reference in console. If that's not npc or container, not work.
+
+### Display only overrided
+When on this option, mod checks your real outfit and apply only you already worn parts. default value is off.
+
+### Disable NPC outfit lookup
+This mod have lookup feature for automaticaly apply outfit, but this option will stop lookup feature.  
+For detail, this option stop "save" lookup. so if you want remove every lookup, you need to remove contents of Lookups.txt
