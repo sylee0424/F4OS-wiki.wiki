@@ -1,4 +1,6 @@
 
+[Mod Page (Nexus)](https://www.nexusmods.com/fallout4/mods/75285)
+
 ## What is this mod?
 This mod made for change visual outfit but never effect stats. Like [Skyrim Outfit System](https://www.nexusmods.com/skyrim/mods/97066) and [Revived](https://www.nexusmods.com/skyrimspecialedition/mods/42162)
 
@@ -19,7 +21,7 @@ This mod require [F4SE](https://f4se.silverlock.org/) and [MCM](https://www.nexu
 ## File Structure
 [L10N](https://github.com/sylee0424/F4OS-wiki/wiki/L10N)  
 [Outfits](https://github.com/sylee0424/F4OS-wiki/wiki/Outfits)  
-Looups.txt  
+[Lookups.txt](https://github.com/sylee0424/F4OS-wiki/wiki/Lookups.txt)  
 
 ## Known issue
 (pending)  
