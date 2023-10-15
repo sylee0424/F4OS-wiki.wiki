@@ -27,3 +27,6 @@ This is same to [overwrite option](https://github.com/sylee0424/F4OS-wiki/wiki/I
 
 ### player_invisible
 This line make this outfit to invisible in interface. If you already open interface in game, you find no outfit was there except "default". This option is explain why didn't see this.
+
+### Comment
+Comment is can write by #. if text is after #, it is ignored. there is no multiline comment.
