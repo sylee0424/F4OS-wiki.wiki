@@ -10,9 +10,9 @@ You can change your outfit to what you want. in any time, no need to have that a
 [Fastest way](https://github.com/sylee0424/F4OS-wiki/wiki/Fastest-way-for-use-mod)  
 [Interface help](https://github.com/sylee0424/F4OS-wiki/wiki/Interface-help-and-general-usage)
 
-## In-Game config
+## Config
 MCM  
-Interface  
+Ini file  
 
 ## File Structure
 L10N  
