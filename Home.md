@@ -8,7 +8,7 @@ You can change your outfit to what you want. in any time, no need to have that a
 
 ## Basic usage
 [Fastest way](https://github.com/sylee0424/F4OS-wiki/wiki/Fastest-way-for-use-mod)  
-Interface help
+[Interface help](https://github.com/sylee0424/F4OS-wiki/wiki/Interface-help-and-general-usage)
 
 ## In-Game config
 MCM  
