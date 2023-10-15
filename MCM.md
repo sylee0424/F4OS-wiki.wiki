@@ -38,4 +38,4 @@ When on this option, mod checks your real outfit and apply only you already worn
 
 ### Disable NPC outfit lookup
 This mod have lookup feature for automaticaly apply outfit, but this option will stop lookup feature.  
-For detail, this option stop "save" lookup. so if you want remove every lookup, you need to remove contents of Lookups.txt
+For detail, this option stop "save" lookup. so if you want remove every lookup, you need to remove contents of [Lookups.txt](https://github.com/sylee0424/F4OS-wiki/wiki/Lookups.txt)
