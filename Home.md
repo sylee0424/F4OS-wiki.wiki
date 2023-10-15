@@ -4,6 +4,8 @@ This mod made for change visual outfit but never effect stats. Like [Skyrim Outf
 
 You can change your outfit to what you want. in any time, no need to have that armor, can use entire gameplay and new game.
 
+This mod require [F4SE](https://f4se.silverlock.org/) and [MCM](https://www.nexusmods.com/fallout4/mods/21497).
+
 ![outfit change gif](https://github.com/sylee0424/F4OS-wiki/blob/main/output.gif?raw=true)
 
 ## Basic usage
@@ -11,7 +13,7 @@ You can change your outfit to what you want. in any time, no need to have that a
 [Interface help](https://github.com/sylee0424/F4OS-wiki/wiki/Interface-help-and-general-usage)
 
 ## Config
-MCM  
+[MCM](https://github.com/sylee0424/F4OS-wiki/wiki/MCM)  
 INI file  
 
 ## File Structure
