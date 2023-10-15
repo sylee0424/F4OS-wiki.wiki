@@ -12,7 +12,7 @@ You can change your outfit to what you want. in any time, no need to have that a
 
 ## Config
 MCM  
-Ini file  
+INI file  
 
 ## File Structure
 L10N  
