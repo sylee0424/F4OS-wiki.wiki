@@ -7,7 +7,7 @@ You can change your outfit to what you want. in any time, no need to have that a
 ![outfit change gif](https://github.com/sylee0424/F4OS-wiki/blob/main/output.gif?raw=true)
 
 ## Basic usage
-Fastest way  
+[Fastest way](https://github.com/sylee0424/F4OS-wiki/wiki/Fastest-way-for-use-mod)  
 Interface help
 
 ## In-Game config
