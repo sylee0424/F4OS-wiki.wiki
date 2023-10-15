@@ -18,7 +18,7 @@ This mod require [F4SE](https://f4se.silverlock.org/) and [MCM](https://www.nexu
 
 ## File Structure
 [L10N](https://github.com/sylee0424/F4OS-wiki/wiki/L10N)  
-Outfits  
+[Outfits](https://github.com/sylee0424/F4OS-wiki/wiki/Outfits)  
 Looups.txt  
 
 ## Known issue
