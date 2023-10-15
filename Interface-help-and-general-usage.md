@@ -1,4 +1,7 @@
 
+## Before anything
+Please read [MCM](https://github.com/sylee0424/F4OS-wiki/wiki/MCM) page and assign hotkey.
+
 ## So, how this button works?
 This page is created for you. Here is infomation for interface's button, label, list, ... every component is.  
 
