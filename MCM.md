@@ -28,6 +28,9 @@ Stretch interface to scale. 1 is full screen (in 16:9 ratio screen). default val
 ### Background opacity
 Set opacity of left and right list. Not affect in other component. default value is 1 (opaque).
 
+### Text color, Base background color, Base border color, Highlight background color, Highlight border color
+Set color of Interface. Only hexadecimal number is aqquired. ex) FF0000(red), 00FF00(green), 0000FF(blue).
+
 ## Debug
 
 ### Hotkey for Debug
@@ -39,3 +42,9 @@ When on this option, mod checks your real outfit and apply only you already worn
 ### Disable NPC outfit lookup
 This mod have lookup feature for automaticaly apply outfit, but this option will stop lookup feature.  
 For detail, this option stop "save" lookup. so if you want remove every lookup, you need to remove contents of [Lookups.txt](https://github.com/sylee0424/F4OS-wiki/wiki/Lookups.txt)
+
+### NPC outfit lookup type
+Set type of outfit data for npc. default value is Reference.
+
+### Save outfit for temp ref
+Enable save outfit for temporal reference (a references who created by script or quest). default value is off.
