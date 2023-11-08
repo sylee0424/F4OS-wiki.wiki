@@ -1,18 +1,18 @@
 
-## Before doing anything
+# Before doing anything
 Go to MCM menu, select "Fallout 4 Outfit System", click "Hotkey for Interface Start" and assign key wat you want and may not use in game play.  
 This [Hotkey] will use every situation, so you MUST ASSIGN AND REMEMBER [Hotkey].  
 [Tab] is key for exit interface. you need remember this too.  
 
-## I don't want know how this mod works. I just want play.
+# I don't want know how this mod works. I just want play.
 This page is created for you. find what you want, go and do it.
   
-### I want assign npc's outfit
+## I want assign npc's outfit
 Press [Hotkey] while face target npc, press "Add Outfit" button, write name for that outfit at popup-ed message box, and click confirm.  
 
 After this actions, you can see assigned outfit at bottom of left list box. Press [Tab] for exit.  
 
-### I want apply outfit to me
+## I want apply outfit to me
 Press [Hotkey] while face nobody, find outfit what you want apply in left list box, click it, press "Apply" button, Press [Tab] for exit.  
 
 After this actions, you can see your outfit is changed but stats is not changed.  
