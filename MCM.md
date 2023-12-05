@@ -48,3 +48,15 @@ Set type of outfit data for npc. default value is Reference.
 
 ### Save outfit for temp ref
 Enable save outfit for temporal reference (a references who created by script or quest). default value is off.
+
+### Remove underarmor scaling
+Disable underarmor scaling. This will prevent skin inflation, but can cause visual glitch.
+
+### Track Not Assigned Actor
+Option for when "NPC outfit lookup type" is not "Reference". This will apply changes for duplicated npc at immidiate, but can cause rag and pause.
+
+### Disable Power Armor Support
+2.5.0.0 and after version contains power armor support, but someone want revert back it. This will disable support, so make simmilar experience.
+
+### Interface Language
+Set interface's translation file. Translation file is located [{mod_location}\F4SE\Plugins\F4OS\L10N](../L10N). If there are no specified file, mod will try game language file. If still no file, this will work as "en" (= load en.txt file).
