@@ -59,4 +59,4 @@ Option for when "NPC outfit lookup type" is not "Reference". This will apply cha
 2.5.0.0 and after version contains power armor support, but someone want revert back it. This will disable support, so make simmilar experience.
 
 ### Interface Language
-Set interface's translation file. Translation file is located [{mod_location}\F4SE\Plugins\F4OS\L10N](../L10N). If there are no specified file, mod will try game language file. If still no file, this will work as "en" (= load en.txt file).
+Set interface's translation file. Translation file is located [{mod_location}\F4SE\Plugins\F4OS\L10N](./L10N). If there are no specified file, mod will try game language file. If still no file, this will work as "en" (= load en.txt file).
