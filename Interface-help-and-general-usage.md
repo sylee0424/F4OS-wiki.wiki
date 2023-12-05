@@ -29,12 +29,27 @@ Button for add outfit. Face target and press this button, [10. Message box] will
 ### 7. Apply button
 Button for apply. Press this button while [4. Outfit list] have selected outfit, apply outfit to target who scribed at [1. Target indicator].  
 
-### 8. Update button
-Button for update. Press this button while [4. Outfit list] have selected outfit, assign outfit from target who scribed at [1. Target indicator] like [6. Add outfit button].  
-
-### 9. Delete button
+### 8. Delete button
 Button for delete. Press this button while [4. Outfit list] have selected outfit, delete outfit.  
 
-### 10. Message box
-Popup box at required. Used for set outfit name, action confirm doublr-check, display error. If you click outside of box, it's same to cancel. While set outfit name, [Esc] key work for cancel, [Enter] key work for confirm.
+### 9. Exclude button
+Button for open exclude armor interface. See below.  
 
+### 10. Message box
+Popup box at required. Used for set outfit name, action confirm double-check, display error. If you click outside of box, it's same to cancel. While set outfit name, [Esc] key work for cancel, [Enter] key work for confirm.
+
+## Exclude Armor / Add Item
+![additional interface image](https://i.ibb.co/tX00RWW/20231125161207-1.png)  
+
+This interface use for Exclude Armor / Add Item.
+
+### 1. Left List
+In exclude armor interface, this will display excluded armor. If you double-click one, you can remove it from excluded armor list.  
+In add item interface, this will display plugins name. If you select one, [2. Right List] will display that plugin's armor.
+
+### 2. Right List
+In exclude armor interface, this will display armors in your inventory. If you double-click one, you can add it to excluded armor list.  
+In add item interface, this will display armors in plugin. If you double-click one, you can add it to selected outfit.
+
+### 3. Close Button
+Go back to main interface.
