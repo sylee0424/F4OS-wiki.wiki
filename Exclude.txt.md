@@ -1,6 +1,8 @@
 ## I want {your armor name here} make not affect by outfit.
 You can use Exclude.txt. This file located F4SE/Plugins/F4OS/Exclude.txt, and make armor to not affect by outfit.
 
+This page is only for manual edit, you can edit easily at [Ex Config] Button.
+
 ## File structure
 
 ### Exclude armor
