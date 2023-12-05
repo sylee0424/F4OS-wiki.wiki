@@ -1,6 +1,7 @@
 
 ## Why INI file is used?
-Because some options are difficult to apply by MCM, so we need other way.
+~Because some options are difficult to apply by MCM, so we need other way.~
+deprecated. there is no need to edit ini file. this feature will delete soon.
 
 ## So, Where it is?
 {mod_location}\\F4SE\\Plugins\\Fallout4OutfitSystem.ini
