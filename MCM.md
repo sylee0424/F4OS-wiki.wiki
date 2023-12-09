@@ -58,5 +58,11 @@ Option for when "NPC outfit lookup type" is not "Reference". This will apply cha
 ### Disable Power Armor Support
 2.5.0.0 and after version contains power armor support, but someone want revert back it. This will disable support, so make simmilar experience.
 
+### Armor Reequip Enable
+Option for compatibility to [HHS](https://www.nexusmods.com/fallout4/mods/39850). If on, reequip some armor after apply outfit, and that action will make HHS correct actor's height.
+
+### Armor Reequip Delay (millisecond)
+Option for adjust delay from apply outfit to reequip armor when "Armor Reequip Enable" is on. If too small, HHS can't correct height, so never set too small.
+
 ### Interface Language
 Set interface's translation file. Translation file is located [{mod_location}\F4SE\Plugins\F4OS\L10N](./L10N). If there are no specified file, mod will try game language file. If still no file, this will work as "en" (= load en.txt file).
